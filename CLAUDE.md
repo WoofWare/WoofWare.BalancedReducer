@@ -10,7 +10,7 @@ This is WoofWare.BalancedReducer, a F# port of Jane Street's balanced reducer fr
 
 The project consists of two main components:
 - `WoofWare.BalancedReducer/` - The main library targeting netstandard2.0
-- `WoofWare.BalancedReducer.Test/` - NUnit tests targeting net9.0
+- `WoofWare.BalancedReducer.Test/` - NUnit tests targeting net11.0
 
 ### Core Implementation
 - `BalancedReducer.fsi` - Public API with comprehensive documentation
